@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:focusable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceListItem" android:id="@id/voice" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:id="@id/version" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            <TextView android:id="@id/attrib" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+        </LinearLayout>
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progress" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@id/play" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/play" app:icon="@drawable/ic_play" app:iconSize="48.0dp" style="?materialIconButtonStyle" />
+    <com.google.android.material.button.MaterialButton android:id="@id/action" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/install" app:icon="@drawable/ic_download" app:iconSize="48.0dp" style="?materialIconButtonStyle" />
+</LinearLayout>

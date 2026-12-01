@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/vm_item_card" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground" android:importantForAccessibility="yes" android:layoutDirection="locale" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="16.0dp" app:cardElevation="1.0dp" app:strokeColor="@color/outline" app:strokeWidth="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/on_surface" android:id="@id/vm_item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/on_surface" android:id="@id/vm_item_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:alpha="0.75" android:importantForAccessibility="no" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

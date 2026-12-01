@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:background="@color/surface" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/vm_toolbar" android:theme="@style/ThemeOverlay.Material3.Dark" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:title="@string/voice_downloading_generic" app:titleCentered="true" app:titleTextColor="#ffffffff" style="@style/Widget.Material3.Toolbar.OnSurface" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="18.0dp" app:cardElevation="1.0dp" app:strokeColor="@color/outline" app:strokeWidth="1.0dp">
+            <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ProgressBar android:id="@id/vm_dl_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="0" android:importantForAccessibility="yes" style="?android:progressBarStyleHorizontal" />
+                <com.google.android.material.button.MaterialButton android:id="@id/vm_dl_background" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="20.0dp" android:text="@string/download_in_background_btn" app:cornerRadius="14.0dp" style="@style/Widget.Material3.Button" />
+                <com.google.android.material.button.MaterialButton android:id="@id/vm_dl_cancel" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="12.0dp" android:text="@string/cancel_download_btn" app:cornerRadius="14.0dp" style="@style/Widget.Material3.Button.TonalButton" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

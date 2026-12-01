@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:background="@color/surface" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/vm_toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationContentDescription="@string/abc_action_bar_up_description" app:navigationIcon="@drawable/abc_ic_ab_back_material" app:navigationIconTint="@color/on_surface" app:title="" app:titleCentered="true" app:titleTextColor="@color/on_surface" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.material.button.MaterialButton android:id="@id/vm_filter_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52.0dp" android:layout_marginStart="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginEnd="16.0dp" android:layout_marginBottom="4.0dp" android:gravity="center_vertical|start" android:textAllCaps="false" android:textSize="15.0sp" android:textColor="@color/on_surface" app:backgroundTint="@color/surface" app:cornerRadius="16.0dp" app:strokeColor="@color/outline" app:strokeWidth="1.0dp" style="@style/Widget.Material3.Button.OutlinedButton" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <ListView android:id="@id/vm_list" android:paddingStart="16.0dp" android:paddingTop="8.0dp" android:paddingEnd="16.0dp" android:paddingBottom="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="10.0dp" />
+            <TextView android:id="@id/vm_filter_empty" android:visibility="gone" android:gravity="center" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/voice_filter_empty" android:textSize="16.0sp" android:textColor="@color/on_surface" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

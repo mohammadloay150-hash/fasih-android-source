@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="4.0dp" android:layoutDirection="locale" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="14.0dp" app:cardElevation="0.0dp" app:strokeColor="@color/outline" app:strokeWidth="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="14.0dp" android:paddingRight="16.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/on_surface" android:id="@id/tv_original" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0sp" android:textColor="?colorPrimary" android:id="@id/tv_replacement" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
